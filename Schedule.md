@@ -5,16 +5,16 @@
 1. 佣金增加‘即将获佣’
 ## 计划中
 1. 增加消息机制，发送消息给相关对象；_大约耗时 3-4 天_
-1. [下单时可以定制发票](https://github.com/JoleneOL/market-manage/issues/49);_大约耗时 2天_
-1. [公司后台增加发票管理](https://github.com/JoleneOL/market-manage/issues/50);_大约耗时 2天_
+1. 付款时，可通过生成付款码让他人支付
 1. 巴啦啦，物流接入;_大约n天_
-1. 退款流程 https://github.com/JoleneOL/market-manage/projects/1 ；_大约耗时 1周_
+1. 代理商降级/删除,转让
 1. 我的佣金;提现功能可以在一个月内完成，反正没有佣金可提; 略
-1. 我的设备，仅仅展示; _需要确定显示设备的范围和登录身份的关系_
 1. 爱心天使提现需要验证手机号码；代理商提现需按照合同
 1. 爱心天使提现拥有5笔订单(特指佣金)免税率优惠
-1. 付款时，可通过生成付款码让他人支付
-1. 代理商降级/删除,转让
+1. [下单时可以定制发票](https://github.com/JoleneOL/market-manage/issues/49);_大约耗时 2天_
+1. [公司后台增加发票管理](https://github.com/JoleneOL/market-manage/issues/50);_大约耗时 2天_
+1. 退款流程 https://github.com/JoleneOL/market-manage/projects/1 ；_大约耗时 1周_
+1. 我的设备，仅仅展示; _需要确定显示设备的范围和登录身份的关系_
 1. 发票？？是今天新增的功能，可以过几天； _耗时未知，功能还不清楚_
 
 老板意见栏
