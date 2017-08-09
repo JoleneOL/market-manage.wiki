@@ -12,7 +12,8 @@
 1. 代理商降级/删除,转让
 1. 我的佣金;提现功能可以在一个月内完成，反正没有佣金可提; 略
 1. 爱心天使提现需要验证手机号码；代理商提现需按照合同
-1. 爱心天使提现拥有5笔订单(特指佣金)免税率优惠
+1. ~~爱心天使提现拥有5笔订单(特指佣金)免税率优惠~~
+1. ~~爱心天使提现拥有首笔订单金额(仅货款)相同的免税率优惠提现金额~~
 1. [下单时可以定制发票](https://github.com/JoleneOL/market-manage/issues/49);_大约耗时 2天_
 1. [公司后台增加发票管理](https://github.com/JoleneOL/market-manage/issues/50);_大约耗时 2天_
 1. 退款流程 https://github.com/JoleneOL/market-manage/projects/1 ；_大约耗时 1周_
