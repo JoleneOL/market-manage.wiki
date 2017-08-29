@@ -5,7 +5,7 @@
 ## 入口
 管理入口: http://test.lmjia.cn
 
-公众号入口: ![](http://mmbiz.qpic.cn/mmbiz_jpg/GpYCX14mlyKZAO9K54BA4p2pJV4bRAWeyoTIzqkHqwria78eqYWSGegJdk8pLvUkBsXdCic0SYWSOesiaLEwDpYdQ/0)
+公众号入口: ![](https://cdn.lmjia.cn/lmjia_test_wechat_qrcode.jpg)
 ## 默认身份
 最高管理员 root:654321
 
