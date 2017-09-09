@@ -7,6 +7,20 @@
 
 公众号入口: ![](https://cdn.lmjia.cn/lmjia_test_wechat_qrcode.jpg)
 ## 默认身份
-最高管理员 root:654321
+* 最高管理员 root 密码:654321
+* 默认代理商 master 密码:123456
 
-默认代理商 master:123456
+## 自动部署
+### 环境要求
+* maven 3 or +
+* java 8 or +
+### 激活profile
+当前maven配置中允许在执行install时自动部署至测试平台，只要激活了_cj_approved_deploy profile;
+激活有2种方式:
+1. 设置环境变量_cj_approved_deploy to 1; 各个OS设置方法并不相同，此处不再赘述；
+1. 启动install时附加参数 **-P _cj_approved_deploy**
+### 执行！
+> mvn -DskipTests=true
+
+执行时会提示输入密码(用户名为执行时用户名，如果开启了openSSH并且信任了你发布的公钥则不再需要密码)；
+若需要支持测试平台部署的用户，请跟我(CJ)索取。
