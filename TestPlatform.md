@@ -20,7 +20,7 @@
 1. 设置环境变量_cj_approved_deploy to 1; 各个OS设置方法并不相同，此处不再赘述；
 1. 启动install时附加参数 **-P _cj_approved_deploy**
 ### 执行！
-> mvn -DskipTests=true
+> mvn install -DskipTests=true
 
 执行时会提示输入密码(用户名为执行时用户名，如果开启了openSSH并且信任了你发布的公钥则不再需要密码)；
 若需要支持测试平台部署的用户，请跟我(CJ)索取。
