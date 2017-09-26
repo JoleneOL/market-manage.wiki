@@ -14,10 +14,10 @@
 1. 分仓以及分安装物流;
 1. 付款时，可通过生成付款码让他人支付;
 ## 计划中
+1. https://github.com/JoleneOL/market-manage/issues/171
 1. 后台更改代理商关系--推荐关系
 1. https://github.com/JoleneOL/market-manage/issues/170
 1. https://github.com/JoleneOL/market-manage/issues/165
-1. https://github.com/JoleneOL/market-manage/issues/171
 1. 促销员体系，可以获得临时的预设分佣，通过回复可以获得曾经扫码的用户列表；
 1. 佣金上关于区域奖励的部署;
 1. 限购计划测试时间；_已完成，未发布_
