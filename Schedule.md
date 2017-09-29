@@ -13,8 +13,8 @@
 1. 我的团队以及分佣;
 1. 分仓以及分安装物流;
 1. 付款时，可通过生成付款码让他人支付;
-## 计划中
 1. https://github.com/JoleneOL/market-manage/issues/171
+## 计划中
 1. 后台更改代理商关系--推荐关系
 1. https://github.com/JoleneOL/market-manage/issues/170
 1. https://github.com/JoleneOL/market-manage/issues/165
