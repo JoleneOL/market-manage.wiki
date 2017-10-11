@@ -14,18 +14,16 @@
 1. 分仓以及分安装物流;
 1. 付款时，可通过生成付款码让他人支付;
 1. https://github.com/JoleneOL/market-manage/issues/171
+1. 促销员体系，可以获得临时的预设分佣，通过回复可以获得曾经扫码的用户列表；
+1. 限购计划测试时间；
 ## 计划中
 1. 后台更改代理商关系--推荐关系
-1. https://github.com/JoleneOL/market-manage/issues/170
 1. https://github.com/JoleneOL/market-manage/issues/165
-1. 促销员体系，可以获得临时的预设分佣，通过回复可以获得曾经扫码的用户列表；
 1. 佣金上关于区域奖励的部署;
-1. 限购计划测试时间；_已完成，未发布_
 1. 代理商降级/删除,转让
 1. [下单时可以定制发票](https://github.com/JoleneOL/market-manage/issues/49);_大约耗时 2天_
 1. [公司后台增加发票管理](https://github.com/JoleneOL/market-manage/issues/50);_大约耗时 2天_
 1. 退款流程 https://github.com/JoleneOL/market-manage/projects/1 ；_大约耗时 1周_
 
 老板意见栏
-> 1、消息和发票先做，2、再做海尔的物流接口，3、接花呗，4、接投融的按揭码（今天新谈了，就验证按揭码，时间可能一两天就够了）
-
+> 暂无
