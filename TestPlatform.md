@@ -7,7 +7,8 @@
 ## 入口
 管理入口: http://test.lmjia.cn
 
-公众号入口: ![二维码](https://cdn.lmjia.cn/lmjia_test2_wechat_qrcode.jpg)
+公众号入口: ![二维码](http://cdn.lmjia.cn/lmjia_test2_wechat_qrcode.jpg)
+
 才才测试平台
 
 ## 默认身份
