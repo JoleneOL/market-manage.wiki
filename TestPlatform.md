@@ -7,7 +7,7 @@
 ## 入口
 管理入口: http://test.lmjia.cn
 
-公众号入口: ![](https://cdn.lmjia.cn/lmjia_test_wechat_qrcode.jpg)
+公众号入口: ![](https://cdn.lmjia.cn/lmjia_test2_wechat_qrcode.jpg)
 ## 默认身份
 * 最高管理员 root 密码:654321
 * 默认代理商 master 密码:123456
